@@ -1,0 +1,159 @@
+/*=========================================
+        <= 1200px
+=========================================*/
+
+@media (max-width:1200px){
+
+    .container{
+
+        width:90%;
+
+    }
+
+    .hero-container,
+    .about-container,
+    .reservation-container{
+
+        gap:3rem;
+
+    }
+
+}
+
+/*=========================================
+        <= 992px
+=========================================*/
+
+@media (max-width:992px){
+
+    .hero-container,
+    .about-container,
+    .reservation-container{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+    .hero-buttons{
+
+        justify-content:center;
+
+    }
+
+    .hero-stats{
+
+        justify-content:center;
+
+    }
+
+    .about-images{
+
+        margin:auto;
+
+    }
+
+}
+
+/*=========================================
+        <= 768px
+=========================================*/
+
+@media (max-width:768px){
+
+    .nav-menu{
+
+        position:fixed;
+
+        top:90px;
+
+        right:-100%;
+
+        width:280px;
+
+        height:calc(100vh - 90px);
+
+        background:var(--dark);
+
+        flex-direction:column;
+
+        justify-content:flex-start;
+
+        padding-top:40px;
+
+        transition:.4s;
+
+    }
+
+    .nav-menu.active{
+
+        right:0;
+
+    }
+
+    .nav-toggle{
+
+        display:block;
+
+        font-size:1.6rem;
+
+        cursor:pointer;
+
+    }
+
+}
+
+/*=========================================
+        <= 576px
+=========================================*/
+
+@media (max-width:576px){
+
+    .hero h1{
+
+        font-size:2.4rem;
+
+    }
+
+    .section-title{
+
+        font-size:2rem;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+    }
+
+    .featured-grid,
+    .gallery-grid,
+    .testimonial-grid,
+    .contact-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .reservation-form{
+
+        padding:25px;
+
+    }
+
+    .footer-container{
+
+        text-align:center;
+
+    }
+
+    .social-links{
+
+        justify-content:center;
+
+    }
+
+}
+

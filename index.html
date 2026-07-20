@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <meta
+        name="description"
+        content="Savory Restaurant offers an unforgettable fine dining experience with handcrafted meals made from the freshest ingredients."
+    >
+    <meta
+        name="keywords"
+        content="restaurant, fine dining, food, reservations, gourmet, luxury restaurant"
+    >
+    <meta name="author" content="Darrel Erureh">
+
+    <!-- Website Title -->
+    <title>Savory | Fine Dining Restaurant</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+    <meta name="description" content="Savory is a modern restaurant website featuring an elegant dining experience, chef-crafted dishes, online reservations, and premium customer service.">
+
+<meta name="keywords" content="restaurant, food, fine dining, HTML, CSS, JavaScript, portfolio website">
+
+<meta name="author" content="Darrel Erureh">
+
+<meta property="og:title" content="Savory Restaurant">
+
+<meta property="og:description" content="Modern Restaurant Landing Page">
+
+<meta property="og:image" content="images/preview.jpg">
+
+<meta property="og:type" content="website">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/meatballs.png">
+<link rel="shortcut icon" href="icons/meatballs.png">
+</head>
+
+<body>
+
+    <!-- Header -->
+    
+<header class="header">
+    <nav class="navbar container">
+
+        <!-- Logo -->
+        <a href="#" class="logo">
+            Savory
+        </a>
+
+            <div class="nav-toggle">
+
+    <i class="fa-solid fa-bars"></i>
+
+</div>
+
+        <!-- Navigation Links -->
+        <ul class="nav-menu">
+
+            <li class="nav-item">
+                <a href="#home" class="nav-link active">Home</a>
+            </li>
+
+            <li class="nav-item">
+                <a href="#about" class="nav-link">About</a>
+            </li>
+
+            <li class="nav-item">
+                <a href="#menu" class="nav-link">Menu</a>
+            </li>
+
+            <li class="nav-item">
+                <a href="#gallery" class="nav-link">Gallery</a>
+            </li>
+
+            <li class="nav-item">
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+            </li>
+
+            <li class="nav-item">
+                <a href="#reservation" class="nav-link">Reservation</a>
+            </li>
+
+            <li class="nav-item">
+                <a href="#contact" class="nav-link">Contact</a>
+            </li>
+
+        </ul>
+
+        <!-- CTA Button -->
+        <a href="#reservation" class="btn nav-btn">
+            Book a Table
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="menu-toggle" aria-label="Open navigation menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </nav>
+</header>
+
+    <!-- Main Content -->
+    <main>
+<!-- ==========================================
+                HERO SECTION
+=========================================== -->
+
+
+<section class="hero" id="home">
+<div class="hero-shape shape-1"></div>
+<div class="hero-shape shape-2"></div>
+
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-container">
+
+        <!-- Hero Content -->
+        <div class="hero-content">
+
+            <span class="hero-subtitle">
+                Fine Dining Experience
+            </span>
+
+            <h1 class="hero-title">
+                Where Every Meal Becomes a Masterpiece
+            </h1>
+
+            <p class="hero-description">
+                Discover handcrafted dishes prepared by world-class chefs
+                using only the freshest ingredients, served in an elegant
+                atmosphere designed to create unforgettable dining moments.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#menu" class="btn">
+                    View Menu
+                </a>
+
+                <a href="#reservation" class="btn btn-outline">
+                    Reserve Table
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Hero Image -->
+        <div class="hero-image">
+
+            <img
+                src="images/hero-food.jfif"
+                alt="Luxury Restaurant Dish"
+            >
+
+        </div>
+
+    </div>
+
+</section>
+
+<div class="hero-stats">
+
+    <div class="stat-card">
+
+        <i class="fa-solid fa-star"></i>
+
+        <div>
+
+            <h3>4.9</h3>
+            <p>Customer Rating</p>
+
+        </div>
+
+    </div>
+
+    <div class="stat-card">
+
+        <i class="fa-solid fa-user-chef"></i>
+
+        <div>
+
+            <h3>15+</h3>
+            <p>Years Experience</p>
+
+        </div>
+
+    </div>
+
+    <div class="stat-card">
+
+        <i class="fa-solid fa-utensils"></i>
+
+        <div>
+
+            <h3>10K+</h3>
+            <p>Happy Guests</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ==========================================
+                ABOUT SECTION
+=========================================== -->
+
+<section class="about section" id="about">
+
+    <div class="container about-container">
+
+        <!-- About Images -->
+        <div class="about-images">
+
+            <img
+                src="images/about-main.jfif"
+                alt="Luxury restaurant interior"
+                class="about-main-image"
+            >
+
+            <img
+                src="images/about-small.jfif"
+                alt="Chef preparing gourmet meal"
+                class="about-small-image"
+            >
+
+            <div class="experience-badge">
+
+                <h2>15+</h2>
+                <span>Years of Excellence</span>
+
+            </div>
+
+        </div>
+
+        <!-- About Content -->
+        <div class="about-content">
+
+            <span class="section-subtitle">
+                Our Story
+            </span>
+
+            <h2 class="section-title">
+                Passion, Perfection, and Exceptional Dining
+            </h2>
+
+            <p class="about-text">
+                Since 2008, Savory has been creating unforgettable dining
+                experiences by combining premium ingredients, innovative
+                recipes, and exceptional hospitality. Every dish is carefully
+                crafted to delight your taste buds and create lasting memories.
+            </p>
+
+            <div class="about-features">
+
+                <div class="feature">
+                    <i class="fa-solid fa-check"></i>
+                    <span>Fresh Organic Ingredients</span>
+                </div>
+
+                <div class="feature">
+                    <i class="fa-solid fa-check"></i>
+                    <span>Award Winning Chefs</span>
+                </div>
+
+                <div class="feature">
+                    <i class="fa-solid fa-check"></i>
+                    <span>Luxury Dining Atmosphere</span>
+                </div>
+
+                <div class="feature">
+                    <i class="fa-solid fa-check"></i>
+                    <span>Private Event Services</span>
+                </div>
+
+            </div>
+
+            <a href="#reservation" class="btn">
+                Reserve Your Table
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+            FEATURED DISHES
+=========================================== -->
+
+<section class="featured section" id="menu">
+
+    <div class="container">
+
+        <span class="section-subtitle">
+            Featured Dishes
+        </span>
+
+        <h2 class="section-title">
+            Chef's Signature Creations
+        </h2>
+
+        <p class="section-description">
+            Every dish is thoughtfully prepared using premium ingredients,
+            bringing together exceptional flavors and artistic presentation.
+        </p>
+
+        <div class="featured-grid">
+
+           <article class="dish-card">
+    <div class="dish-image">
+        <img src="images/dish-1.jfif" alt="Grilled Angus Steak">
+        <span class="dish-category">Premium</span>
+    </div>
+
+    <div class="dish-content">
+        <h3>Grilled Angus Steak</h3>
+        <p>Tender grilled beef served with seasonal vegetables and signature pepper sauce.</p>
+
+        <div class="dish-footer">
+            <div class="rating">
+                <i class="fa-solid fa-star"></i>
+                <span>4.9</span>
+            </div>
+
+            <h4 class="price">$32</h4>
+        </div>
+
+        <a href="#" class="btn">Order Now</a>
+    </div>
+</article>
+
+<article class="dish-card">
+    <div class="dish-image">
+        <img src="images/dish-2.jfif" alt="Creamy Pasta">
+        <span class="dish-category">Italian</span>
+    </div>
+
+    <div class="dish-content">
+        <h3>Creamy Truffle Pasta</h3>
+        <p>Fresh handmade pasta tossed in creamy truffle sauce with parmesan cheese.</p>
+
+        <div class="dish-footer">
+            <div class="rating">
+                <i class="fa-solid fa-star"></i>
+                <span>4.8</span>
+            </div>
+
+            <h4 class="price">$24</h4>
+        </div>
+
+        <a href="#" class="btn">Order Now</a>
+    </div>
+</article>
+
+<article class="dish-card">
+    <div class="dish-image">
+        <img src="images/dish-3.jfif" alt="Chocolate Dessert">
+        <span class="dish-category">Dessert</span>
+    </div>
+
+    <div class="dish-content">
+        <h3>Chocolate Lava Cake</h3>
+        <p>Rich chocolate cake with a warm molten center served with vanilla ice cream.</p>
+
+        <div class="dish-footer">
+            <div class="rating">
+                <i class="fa-solid fa-star"></i>
+                <span>5.0</span>
+            </div>
+
+            <h4 class="price">$16</h4>
+        </div>
+
+        <a href="#" class="btn">Order Now</a>
+    </div>
+</article>
+          
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+                GALLERY
+=========================================== -->
+
+<section class="gallery section" id="gallery">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="section-subtitle">
+                Gallery
+            </span>
+
+            <h2 class="section-title">
+                Moments Worth Savoring
+            </h2>
+
+            <p class="section-description">
+                Explore our elegant dining spaces, signature dishes, and memorable moments captured inside Savory.
+            </p>
+
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+                <img src="images/gallery-img-1.jfif" alt="Restaurant Interior">
+                <div class="gallery-overlay">
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/gallery-img-2.jfif" alt="Chef Cooking">
+                <div class="gallery-overlay">
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/gallery-img-3.jfif" alt="Signature Dish">
+                <div class="gallery-overlay">
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/gallery-img-4.jfif" alt="Dessert">
+                <div class="gallery-overlay">
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/gallery-img-5.jfif" alt="Fine Dining">
+                <div class="gallery-overlay">
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/gallery-img-6.jfif" alt="Guests Dining">
+                <div class="gallery-overlay">
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+                TESTIMONIALS
+=========================================== -->
+
+<section class="testimonials section" id="testimonials">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="section-subtitle">
+                Testimonials
+            </span>
+
+            <h2 class="section-title">
+                What Our Guests Say
+            </h2>
+
+            <p class="section-description">
+                Our guests are at the heart of everything we do. Here's what they have to say about their dining experience at Savory.
+            </p>
+
+        </div>
+
+        <div class="testimonial-grid">
+
+            <!-- Testimonial 1 -->
+
+            <article class="testimonial-card">
+
+                <div class="quote-icon">
+                    <i class="fa-solid fa-quote-left"></i>
+                </div>
+
+                <p class="testimonial-text">
+                    From the warm welcome to the final dessert, every detail was exceptional. The steak was cooked perfectly, and the atmosphere made our anniversary unforgettable.
+                </p>
+
+                <div class="testimonial-rating">
+
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+
+                </div>
+
+                <div class="testimonial-user">
+
+                    <img src="images/testimonials/person-1.jfif" alt="James Carter, a food blogger in professional attire, smiling warmly in restaurant setting, five-star review testimonial">
+
+                    <div>
+
+                        <h4>James Carter</h4>
+                        <span>Food Blogger</span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- Testimonial 2 -->
+
+            <article class="testimonial-card">
+
+                <div class="quote-icon">
+                    <i class="fa-solid fa-quote-left"></i>
+                </div>
+
+                <p class="testimonial-text">
+                    The service was outstanding and the chef's signature pasta exceeded all expectations. I'll definitely be coming back with my family.
+                </p>
+
+                <div class="testimonial-rating">
+
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+
+                </div>
+
+                <div class="testimonial-user">
+
+                    <img src="images/testimonials/person-3.jfif" alt="Sophia Williams, an entrepreneur in professional business attire, expressing satisfaction in upscale dining atmosphere, five-star review testimonial">
+
+                    <div>
+
+                        <h4>Sophia Williams</h4>
+                        <span>Entrepreneur</span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- Testimonial 3 -->
+
+            <article class="testimonial-card">
+
+                <div class="quote-icon">
+                    <i class="fa-solid fa-quote-left"></i>
+                </div>
+
+                <p class="testimonial-text">
+                    An elegant atmosphere, attentive staff, and desserts that are simply unforgettable. Every visit feels like a special occasion.
+                </p>
+
+                <div class="testimonial-rating">
+
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+
+                </div>
+
+                <div class="testimonial-user">
+
+                    <img src="images/testimonials/person-2.jfif" alt="Daniel Moore, a business consultant in formal attire, conveying positive dining experience in elegant restaurant environment, five-star review testimonial">
+
+                    <div>
+
+                        <h4>Daniel Moore</h4>
+                        <span>Business Consultant</span>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+            RESERVATION
+=========================================== -->
+
+<section class="reservation section" id="reservation">
+
+    <div class="container reservation-container">
+
+        <!-- Left Side -->
+
+        <div class="reservation-content">
+
+            <span class="section-subtitle">
+                Reservation
+            </span>
+
+            <h2 class="section-title">
+                Reserve Your Table Today
+            </h2>
+
+            <p class="reservation-text">
+                Experience exceptional dining in a warm and elegant atmosphere.
+                Reserve your table now and let us make your next meal unforgettable.
+            </p>
+
+            <div class="reservation-info">
+
+                <div class="info-box">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>+1 (555) 123-4567</span>
+                </div>
+
+                <div class="info-box">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>123 Gourmet Street, New York</span>
+                </div>
+
+                <div class="info-box">
+                    <i class="fa-solid fa-clock"></i>
+                    <span>Mon - Sun : 10:00 AM - 11:00 PM</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Right Side -->
+
+        <form class="reservation-form" id="reservationForm">
+
+           <input
+    type="text"
+    name="fullName"
+    placeholder="Full Name"
+    required
+>
+
+          <input
+    type="email"
+    name="email"
+    placeholder="Email Address"
+    required
+>
+
+           <input
+    type="tel"
+    name="phone"
+    placeholder="Phone Number"
+    required
+>
+
+           <input
+    type="date"
+    name="date"
+    required
+>
+
+           <input
+    type="time"
+    name="time"
+    required
+>
+
+          <select name="guests" required>
+
+                <option selected disabled>
+                    Number of Guests
+                </option>
+
+                <option>1 Person</option>
+                <option>2 People</option>
+                <option>3 People</option>
+                <option>4 People</option>
+                <option>5+ People</option>
+
+            </select>
+
+            <textarea
+                rows="5"
+                placeholder="Special Request"
+            ></textarea>
+
+            <button class="btn" type="submit">
+
+                Reserve Now
+
+            </button>
+
+            <p class="form-message"></p>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+                CONTACT
+=========================================== -->
+
+<section class="contact section" id="contact">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="section-subtitle">
+                Contact Us
+            </span>
+
+            <h2 class="section-title">
+                We'd Love to Hear From You
+            </h2>
+
+            <p class="section-description">
+                Whether you're planning a romantic dinner, a family celebration,
+                or a corporate event, we're here to help.
+            </p>
+
+        </div>
+
+        <div class="contact-container">
+
+            <div class="contact-card">
+
+                <i class="fa-solid fa-location-dot"></i>
+
+                <h3>Address</h3>
+
+                <p>
+                    123 Gourmet Street<br>
+                    New York, NY 10001
+                </p>
+
+            </div>
+
+            <div class="contact-card">
+
+                <i class="fa-solid fa-phone"></i>
+
+                <h3>Phone</h3>
+
+                <p>
+                    +1 (555) 123-4567
+                </p>
+
+            </div>
+
+            <div class="contact-card">
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <h3>Email</h3>
+
+                <p>
+                    hello@savoryrestaurant.com
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Google Map -->
+
+        <div class="map">
+
+            <iframe
+                src="https://www.google.com/maps?q=New+York&output=embed"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+
+    </div>
+
+</section>
+    </main>
+
+    <!-- Footer -->
+
+    <!-- ==========================================
+                FOOTER
+=========================================== -->
+
+<footer class="footer">
+
+    <div class="container footer-container">
+
+        <!-- Brand -->
+
+        <div class="footer-about">
+
+            <a href="#" class="logo">
+                Savory
+            </a>
+
+            <p>
+                Experience exceptional dining where every meal is crafted with
+                passion, fresh ingredients, and unforgettable hospitality.
+            </p>
+
+            <div class="social-links">
+
+                <a href="#">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-x-twitter"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Quick Links -->
+
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#menu">Menu</a></li>
+
+                <li><a href="#gallery">Gallery</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+        </div>
+
+        <!-- Opening Hours -->
+
+        <div class="footer-hours">
+
+            <h3>Opening Hours</h3>
+
+            <ul>
+
+                <li>Monday - Friday : 10AM - 10PM</li>
+
+                <li>Saturday : 9AM - 11PM</li>
+
+                <li>Sunday : 9AM - 9PM</li>
+
+            </ul>
+
+        </div>
+
+        <!-- Newsletter -->
+
+        <div class="footer-newsletter">
+
+            <h3>Newsletter</h3>
+
+            <p>
+                Subscribe to receive exclusive offers and our latest updates.
+            </p>
+
+            <form>
+
+                <input
+                    type="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <button class="btn">
+
+                    Subscribe
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+
+            © 2026 Savory Restaurant. All Rights Reserved.
+
+        </p>
+
+    </div>
+
+</footer>
+
+    <!-- JavaScript -->
+     <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="js/script.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/validation.js"></script>
+
+    <!-- Back To Top -->
+
+<a href="#home" class="back-to-top">
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+</a>
+
+<!-- ==========================================
+            GALLERY LIGHTBOX
+=========================================== -->
+
+<div class="lightbox">
+
+    <span class="close-lightbox">
+
+        &times;
+
+    </span>
+
+    <img src="" alt="Gallery Preview">
+
+</div>
+
+</body>
+</html>
