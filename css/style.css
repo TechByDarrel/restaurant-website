@@ -62,11 +62,9 @@ html{
 =========================================*/
 
 .container{
-
-    width: min(90%, 1200px);
-
-    margin: 0 auto;
-
+    width:min(92%,1200px);
+    margin:0 auto;
+    padding-inline:1rem;
 }
 /* ================================
    CSS RESET
@@ -121,7 +119,6 @@ textarea{
 /* ================================
    GLOBAL STYLES
 ================================ */
-
 .container{
     width:min(90%, var(--container-width));
     margin-inline:auto;
@@ -294,12 +291,6 @@ p{
 
 }
 
-.nav-btn{
-
-    padding: 12px 28px;
-
-}
-
 .menu-toggle{
 
     display: none;
@@ -332,19 +323,10 @@ p{
 =========================================*/
 
 .hero{
-
     min-height:100vh;
-
     display:flex;
     align-items:center;
-
-    position:relative;
-
-    overflow:hidden;
-
-    background:#111;
-
-    padding-top:90px;
+    padding: 140px 0 80px;
 
 }
 
@@ -427,6 +409,16 @@ p{
     display:flex;
 
     justify-content:center;
+
+}
+
+.hero-content{
+
+    flex:1;
+
+    max-width:550px;
+
+    animation:fadeLeft 1s ease;
 
 }
 
@@ -1739,4 +1731,14 @@ body{
 
     overflow-x:hidden;
 
+}
+.nav-toggle{
+
+    display: none;
+
+}
+
+html,
+body{
+    overflow-x: hidden;
 }

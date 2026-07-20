@@ -73,47 +73,32 @@
 
 @media (max-width:768px){
 
+    .nav-toggle{
+        display: block;
+        font-size: 1.6rem;
+        cursor: pointer;
+    }
+
     .nav-menu{
-
-        position:fixed;
-
-        top:90px;
-
-        right:-100%;
-
-        width:280px;
-
-        height:calc(100vh - 90px);
-
-        background:var(--dark);
-
-        flex-direction:column;
-
-        justify-content:flex-start;
-
-        padding-top:40px;
-
-        transition:.4s;
-
+        position: fixed;
+        top: 90px;
+        right: -100%;
+        width: 280px;
+        height: calc(100vh - 90px);
+        background: var(--dark);
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        padding-top: 40px;
+        transition: .4s;
     }
 
     .nav-menu.active{
-
-        right:0;
-
-    }
-
-    .nav-toggle{
-
-        display:block;
-
-        font-size:1.6rem;
-
-        cursor:pointer;
-
+        right: 0;
     }
 
 }
+
 
 /*=========================================
         <= 576px
@@ -133,11 +118,17 @@
 
     }
 
-    .hero-buttons{
+  .hero-buttons{
 
-        flex-direction:column;
+    display:flex;
 
-    }
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:15px;
+
+}
 
     .featured-grid,
     .gallery-grid,
@@ -184,5 +175,22 @@
 
     width:260px;
     height:260px;
+
+}
+.hero-image img{
+
+    width:100%;
+    max-width:500px;
+
+}
+.hero-content{
+
+    width:100%;
+
+    max-width:100%;
+
+    padding:0 20px;
+
+    box-sizing:border-box;
 
 }
