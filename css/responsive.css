@@ -24,24 +24,36 @@
         <= 992px
 =========================================*/
 
+/*=========================================
+        <= 992px
+=========================================*/
+
 @media (max-width:992px){
 
     .hero-container,
     .about-container,
     .reservation-container{
 
-        grid-template-columns:1fr;
-
+        display:flex;
+        flex-direction:column;
         text-align:center;
+        gap:2rem;
 
     }
 
-    .hero-buttons{
+    .hero-content{
 
-        justify-content:center;
+        order:2;
 
     }
 
+    .hero-image{
+
+        order:1;
+
+    }
+
+    .hero-buttons,
     .hero-stats{
 
         justify-content:center;
@@ -55,7 +67,6 @@
     }
 
 }
-
 /*=========================================
         <= 768px
 =========================================*/
@@ -156,4 +167,22 @@
     }
 
 }
+.hero{
 
+    overflow-x:hidden;
+
+}
+
+.hero-image img{
+
+    width:100%;
+    max-width:320px;
+
+}
+
+.hero-image::before{
+
+    width:260px;
+    height:260px;
+
+}
