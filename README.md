@@ -1,76 +1,135 @@
-# 🍽️ Restaurant Website
+# 🍽️ Savory | Fine Dining Restaurant Website
 
-A modern, responsive restaurant website built with HTML, CSS, and JavaScript. This project showcases a premium restaurant experience with elegant design, smooth animations, and interactive features.
+A modern, responsive restaurant landing page built with **HTML**, **CSS**, and **JavaScript**. The website delivers an elegant dining experience with smooth animations, interactive features, and a fully responsive design for desktop, tablet, and mobile devices.
+
+---
+
+## 🌐 Live Demo
+
+**GitHub Pages:** *(Add your live link here once GitHub Pages is enabled)*
+
+Example:
+
+```
+https://techbydarrel.github.io/restaurant-website/
+```
+
+---
+
+## 📸 Preview
+
+> Add a screenshot of the homepage here.
+
+Example:
+
+```
+images/preview.png
+```
+
+```markdown
+![Savory Preview](images/preview.png)
+```
+
+---
 
 ## ✨ Features
 
-- Responsive design for all devices
-- Modern and elegant UI
-- Sticky navigation bar
-- Smooth scrolling
-- Animated sections
-- Interactive menu
-- Reservation form with validation
-- Testimonials section
-- Image gallery
-- Contact section
-- SEO-friendly structure
+- 🍽️ Elegant Hero Section
+- 📖 Sticky Navigation
+- 📱 Fully Responsive Design
+- 🍔 Mobile Navigation Menu
+- 👨‍🍳 About Section
+- 🥩 Chef's Signature Menu
+- 🖼️ Interactive Gallery
+- ⭐ Customer Testimonials
+- 📅 Reservation Form
+- 📍 Contact Section
+- ⬆️ Back to Top Button
+- ✨ Scroll Animations
+- ⚡ Smooth Scrolling
+- 🎨 Modern UI Design
+
+---
 
 ## 🛠️ Built With
 
 - HTML5
 - CSS3
-- JavaScript (Vanilla)
+- JavaScript (ES6)
+- Font Awesome
 
-## 📁 Project Structure
+---
+
+## 📂 Folder Structure
 
 ```
 restaurant-website/
 │
-├── index.html
-├── README.md
-│
 ├── css/
 │   ├── style.css
-│   ├── responsive.css
-│   └── animations.css
+│   └── responsive.css
 │
 ├── js/
-│   ├── script.js
-│   ├── menu.js
-│   └── validation.js
+│   └── script.js
 │
 ├── images/
+│
 ├── icons/
-└── assets/
+│
+├── index.html
+└── README.md
 ```
 
-## 🎯 Purpose
+---
 
-This project is part of my Web Development Portfolio, demonstrating my ability to build modern, responsive, and user-friendly business websites using only HTML, CSS, and JavaScript.
+## 🚀 Getting Started
 
-## 🚀 Live Demo
+Clone the repository
 
-Coming Soon
+```bash
+git clone https://github.com/TechByDarrel/restaurant-website.git
+```
 
-## 📸 Screenshots
+Navigate into the project
 
-Coming Soon
+```bash
+cd restaurant-website
+```
 
-## 📈 Future Improvements
+Open `index.html` in your browser or use VS Code Live Server.
 
-- Online ordering
-- Dark/Light mode
-- Google Maps integration
-- Backend reservation system
-- CMS integration
+---
+
+## 📱 Responsive
+
+The website is optimized for:
+
+- 💻 Desktop
+- 💻 Laptop
+- 📱 Tablet
+- 📱 Mobile
+
+---
+
+## 📌 Future Improvements
+
+- Online Table Booking Backend
+- Food Ordering System
+- Dark Mode
+- Restaurant Dashboard
+- Payment Integration
+- CMS Integration
+
+---
 
 ## 👨‍💻 Author
 
 **Darrel Erureh**
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/TechByDarrel
 
 ---
 
-⭐ If you like this project, consider giving it a star.
+## 📄 License
+
+This project is licensed under the MIT License.
